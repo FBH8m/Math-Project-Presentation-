@@ -1,0 +1,1878 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المثلثات حولنا</title>
+</head>
+
+<body style="
+    margin:0;
+    padding:0;
+    background:#080e16;
+    color:white;
+    font-family:Arial, sans-serif;
+    overflow:hidden;
+">
+
+    <!-- شريط التقدم -->
+    <div style="
+        position:fixed;
+        top:0;
+        right:0;
+        width:100%;
+        height:5px;
+        background:#1b2938;
+        z-index:20;
+    ">
+        <div id="progress" style="
+            width:11.11%;
+            height:100%;
+            background:#00e5ff;
+            transition:width 0.3s;
+        "></div>
+    </div>
+
+    <!-- رأس العرض -->
+    <header style="
+        position:fixed;
+        top:5px;
+        right:0;
+        width:100%;
+        box-sizing:border-box;
+        padding:15px 20px;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        background:rgba(8,14,22,0.95);
+        border-bottom:1px solid #1b2938;
+        z-index:10;
+    ">
+        <div style="
+            color:#00e5ff;
+            font-size:13px;
+            font-weight:bold;
+            letter-spacing:1px;
+        ">
+            المثلثات حولنا
+        </div>
+
+        <div id="slideNumber" style="
+            color:#9baabd;
+            font-size:13px;
+        ">
+            01 / 09
+        </div>
+    </header>
+
+
+    <!-- منطقة الشرائح -->
+    <main id="slides" style="
+        height:100vh;
+        box-sizing:border-box;
+        padding:85px 20px 100px;
+    ">
+
+
+        <!-- الشريحة 1: الغلاف -->
+        <section class="slide" style="
+            display:flex;
+            height:100%;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            overflow-y:auto;
+        ">
+
+            <div style="
+                color:#00e5ff;
+                font-size:13px;
+                letter-spacing:3px;
+                margin-bottom:20px;
+            ">
+                مشروع الرياضيات
+            </div>
+
+            <h1 style="
+                font-size:clamp(36px, 8vw, 65px);
+                line-height:1.4;
+                margin:0;
+            ">
+                المثلثات
+                <span style="color:#00e5ff;">حولنا</span>
+            </h1>
+
+            <p style="
+                color:#aab7c6;
+                font-size:17px;
+                line-height:1.9;
+                max-width:500px;
+            ">
+                كيف تدخل الأشكال الهندسية في تصميم الأشياء التي نستخدمها ونراها كل يوم؟
+            </p>
+
+            <svg viewBox="0 0 320 230" style="
+                width:min(85%, 330px);
+                margin-top:20px;
+            ">
+                <polygon points="160,15 25,210 295,210"
+                    fill="rgba(0,229,255,0.08)"
+                    stroke="#00e5ff"
+                    stroke-width="3"/>
+
+                <line x1="160" y1="15" x2="160" y2="210"
+                    stroke="white"
+                    stroke-width="2"
+                    stroke-dasharray="7 7"/>
+
+                <circle cx="160" cy="15" r="5" fill="#00e5ff"/>
+                <circle cx="25" cy="210" r="5" fill="#00e5ff"/>
+                <circle cx="295" cy="210" r="5" fill="#00e5ff"/>
+            </svg>
+
+            <p style="
+                color:#718397;
+                font-size:13px;
+                margin-top:15px;
+            ">
+                اكتشف الهندسة في العالم الحقيقي
+            </p>
+
+        </section>
+
+
+        <!-- الشريحة 2: المقدمة -->
+        <section class="slide" style="
+            display:none;
+            height:100%;
+            overflow-y:auto;
+        ">
+
+            <div style="color:#00e5ff; font-size:13px; margin-bottom:12px;">
+                البداية
+            </div>
+
+            <h1 style="font-size:32px; margin:0 0 15px;">
+                هل انتبهت للمثلثات حولك؟
+            </h1>
+
+            <p style="
+                color:#aab7c6;
+                font-size:16px;
+                line-height:1.9;
+            ">
+                قد لا نلاحظها، لكن المثلثات موجودة في كثير من الأشياء التي نستخدمها ونشاهدها.
+            </p>
+
+            <div style="
+                display:grid;
+                grid-template-columns:1fr 1fr;
+                gap:12px;
+                margin-top:22px;
+            ">
+
+                <div style="
+                    background:#111d29;
+                    border:1px solid #243849;
+                    border-radius:15px;
+                    padding:12px;
+                    text-align:center;
+                ">
+                    <div style="font-size:35px; color:#00e5ff;">⌂</div>
+                    <strong>المباني</strong>
+                    <p style="color:#9baabd; font-size:13px;">
+                        الأسقف والهياكل
+                    </p>
+                </div>
+
+                <div style="
+                    background:#111d29;
+                    border:1px solid #243849;
+                    border-radius:15px;
+                    padding:12px;
+                    text-align:center;
+                ">
+                    <div style="font-size:35px; color:#00e5ff;">△</div>
+                    <strong>الطرق</strong>
+                    <p style="color:#9baabd; font-size:13px;">
+                        إشارات التحذير
+                    </p>
+                </div>
+
+                <div style="
+                    background:#111d29;
+                    border:1px solid #243849;
+                    border-radius:15px;
+                    padding:12px;
+                    text-align:center;
+                ">
+                    <div style="font-size:35px; color:#00e5ff;">▱</div>
+                    <strong>الجسور</strong>
+                    <p style="color:#9baabd; font-size:13px;">
+                        الهياكل والدعامات
+                    </p>
+                </div>
+
+                <div style="
+                    background:#111d29;
+                    border:1px solid #243849;
+                    border-radius:15px;
+                    padding:12px;
+                    text-align:center;
+                ">
+                    <div style="font-size:35px; color:#00e5ff;">⌑</div>
+                    <strong>الأثاث</strong>
+                    <p style="color:#9baabd; font-size:13px;">
+                        التصميم والتقسيم
+                    </p>
+                </div>
+
+            </div>
+
+            <div style="
+                background:#172b3a;
+                border-right:4px solid #00e5ff;
+                border-radius:10px;
+                padding:15px;
+                margin-top:20px;
+                line-height:1.8;
+            ">
+                في هذا العرض سنكتشف ستة أمثلة من الحياة الواقعية.
+            </div>
+
+        </section>
+
+
+        <!-- الشريحة 3: الأسقف -->
+        <section class="slide" style="
+            display:none;
+            height:100%;
+            overflow-y:auto;
+        ">
+
+            <div style="color:#00e5ff; font-size:13px; margin-bottom:10px;">
+                الدرس الأول | زوايا المثلثات
+            </div>
+
+            <h1 style="font-size:30px; margin:0 0 10px;">
+                1. تصميم الأسقف
+            </h1>
+
+            <p style="
+                color:#aab7c6;
+                font-size:15px;
+                line-height:1.8;
+            ">
+                في بعض المباني، تُستخدم الهياكل المثلثة لتكوين الأسقف المائلة وتحديد اتجاه العوارض.
+            </p>
+
+            <div style="
+                background:#111d29;
+                border:1px solid #243849;
+                border-radius:17px;
+                padding:15px;
+                margin-top:15px;
+            ">
+
+                <div style="
+                    color:#00e5ff;
+                    font-size:13px;
+                    margin-bottom:10px;
+                ">
+                    جرّب تغيير ميل السقف
+                </div>
+
+                <svg viewBox="0 0 320 220" style="width:100%;">
+
+                    <line x1="25" y1="185" x2="295" y2="185"
+                        stroke="#718397" stroke-width="3"/>
+
+                    <polygon id="roofShape"
+                        points="45,185 160,55 275,185"
+                        fill="rgba(0,229,255,0.09)"
+                        stroke="#00e5ff"
+                        stroke-width="4"/>
+
+                    <line id="roofSupport1"
+                        x1="160" y1="55" x2="160" y2="185"
+                        stroke="white"
+                        stroke-width="2"
+                        stroke-dasharray="6 6"/>
+
+                    <line id="roofSupport2"
+                        x1="45" y1="185" x2="160" y2="185"
+                        stroke="#718397"
+                        stroke-width="2"/>
+
+                    <text x="160" y="210"
+                        fill="#9baabd"
+                        font-size="12"
+                        text-anchor="middle">
+                        قاعدة المبنى
+                    </text>
+
+                </svg>
+
+                <label style="
+                    display:block;
+                    color:#c5d2df;
+                    font-size:14px;
+                    margin:10px 0;
+                ">
+                    غيّر ميل السقف:
+                </label>
+
+                <input type="range"
+                    min="45"
+                    max="115"
+                    value="85"
+                    oninput="changeRoof(this.value)"
+                    style="width:100%; accent-color:#00e5ff;">
+
+                <div id="roofValue" style="
+                    color:#00e5ff;
+                    text-align:center;
+                    margin-top:8px;
+                    font-weight:bold;
+                ">
+                    ميل متوسط
+                </div>
+
+            </div>
+
+            <p style="
+                color:#c5d2df;
+                font-size:14px;
+                line-height:1.9;
+                margin-top:16px;
+            ">
+                يساعد تحديد الزوايا والاتجاهات المهندسين على تصميم سقف يناسب شكل المبنى واحتياجاته.
+            </p>
+
+        </section>
+
+
+        <!-- الشريحة 4: إشارات المرور -->
+        <section class="slide" style="
+            display:none;
+            height:100%;
+            overflow-y:auto;
+        ">
+
+            <div style="color:#00e5ff; font-size:13px; margin-bottom:10px;">
+                الدرس الأول | زوايا المثلثات
+            </div>
+
+            <h1 style="font-size:30px; margin:0 0 10px;">
+                2. إشارات المرور
+            </h1>
+
+            <p style="
+                color:#aab7c6;
+                font-size:15px;
+                line-height:1.8;
+            ">
+                تُستخدم الأشكال المثلثة في إشارات التحذير؛ لأنها تساعد على تمييز الإشارة بسرعة.
+            </p>
+
+            <div style="
+                background:#111d29;
+                border:1px solid #243849;
+                border-radius:17px;
+                padding:15px;
+                margin-top:15px;
+                text-align:center;
+            ">
+
+                <div style="color:#00e5ff; font-size:13px;">
+                    اسحب شريط التدوير
+                </div>
+
+                <svg viewBox="0 0 320 260" style="width:100%;">
+
+                    <line x1="160" y1="155" x2="160" y2="250"
+                        stroke="#718397" stroke-width="9"/>
+
+                    <g id="signGroup" transform="rotate(0 160 110)">
+
+                        <polygon points="160,20 55,195 265,195"
+                            fill="#e64b42"
+                            stroke="#ffffff"
+                            stroke-width="7"
+                            stroke-linejoin="round"/>
+
+                        <polygon points="160,48 82,182 238,182"
+                            fill="#f5f5f5"/>
+
+                        <text x="160" y="150"
+                            fill="#1b2938"
+                            font-size="30"
+                            text-anchor="middle"
+                            font-weight="bold">
+                            !
+                        </text>
+
+                    </g>
+
+                </svg>
+
+                <input type="range"
+                    min="-25"
+                    max="25"
+                    value="0"
+                    oninput="rotateSign(this.value)"
+                    style="width:100%; accent-color:#00e5ff;">
+
+                <div id="signValue" style="
+                    color:#00e5ff;
+                    margin-top:8px;
+                    font-size:14px;
+                ">
+                    اتجاه الإشارة: مستقيم
+                </div>
+
+            </div>
+
+            <p style="
+                color:#c5d2df;
+                font-size:14px;
+                line-height:1.9;
+                margin-top:16px;
+            ">
+                يهتم المصممون بشكل الإشارة واتجاهها وموقعها حتى تكون واضحة للسائقين من مسافة مناسبة.
+            </p>
+
+        </section>
+
+
+        <!-- الشريحة 5: الجسور -->
+        <section class="slide" style="
+            display:none;
+            height:100%;
+            overflow-y:auto;
+        ">
+
+            <div style="color:#00e5ff; font-size:13px; margin-bottom:10px;">
+                الدرس الأول | زوايا المثلثات
+            </div>
+
+            <h1 style="font-size:30px; margin:0 0 10px;">
+                3. بناء الجسور
+            </h1>
+
+            <p style="
+                color:#aab7c6;
+                font-size:15px;
+                line-height:1.8;
+            ">
+                نرى المثلثات في هياكل بعض الجسور؛ إذ تُرتّب القطع لتكوين دعامات مترابطة.
+            </p>
+
+            <div style="
+                background:#111d29;
+                border:1px solid #243849;
+                border-radius:17px;
+                padding:15px;
+                margin-top:15px;
+            ">
+
+                <div style="
+                    color:#00e5ff;
+                    font-size:13px;
+                    margin-bottom:10px;
+                ">
+                    اضغط لإضافة أجزاء الجسر
+                </div>
+
+                <svg viewBox="0 0 330 220" style="width:100%;">
+
+                    <line x1="15" y1="180" x2="315" y2="180"
+                        stroke="#718397" stroke-width="5"/>
+
+                    <line x1="25" y1="155" x2="305" y2="155"
+                        stroke="#00e5ff" stroke-width="5"/>
+
+                    <line x1="25" y1="155" x2="25" y2="180"
+                        stroke="#718397" stroke-width="4"/>
+
+                    <line x1="305" y1="155" x2="305" y2="180"
+                        stroke="#718397" stroke-width="4"/>
+
+                    <g stroke="#00e5ff" stroke-width="4" fill="none">
+
+                        <line x1="25" y1="155" x2="75" y2="70"/>
+                        <line x1="75" y1="70" x2="125" y2="155"/>
+                        <line x1="125" y1="155" x2="175" y2="70"/>
+                        <line x1="175" y1="70" x2="225" y2="155"/>
+                        <line x1="225" y1="155" x2="275" y2="70"/>
+                        <line x1="275" y1="70" x2="305" y2="155"/>
+
+                    </g>
+
+                    <g id="bridgeParts" stroke="white"
+                        stroke-width="4" fill="none"
+                        opacity="0">
+
+                        <line x1="25" y1="155" x2="75" y2="155"/>
+                        <line x1="75" y1="155" x2="125" y2="155"/>
+                        <line x1="125" y1="155" x2="175" y2="155"/>
+                        <line x1="175" y1="155" x2="225" y2="155"/>
+                        <line x1="225" y1="155" x2="275" y2="155"/>
+                        <line x1="275" y1="155" x2="305" y2="155"/>
+
+                        <line x1="75" y1="70" x2="75" y2="155"/>
+                        <line x1="175" y1="70" x2="175" y2="155"/>
+                        <line x1="275" y1="70" x2="275" y2="155"/>
+
+                    </g>
+
+                    <g fill="#00e5ff">
+                        <circle cx="25" cy="155" r="5"/>
+                        <circle cx="75" cy="70" r="5"/>
+                        <circle cx="125" cy="155" r="5"/>
+                        <circle cx="175" cy="70" r="5"/>
+                        <circle cx="225" cy="155" r="5"/>
+                        <circle cx="275" cy="70" r="5"/>
+                        <circle cx="305" cy="155" r="5"/>
+                    </g>
+
+                </svg>
+
+                <button onclick="buildBridge()" style="
+                    width:100%;
+                    background:#00e5ff;
+                    color:#08121b;
+                    border:0;
+                    padding:13px;
+                    border-radius:10px;
+                    font-weight:bold;
+                    font-size:15px;
+                    cursor:pointer;
+                ">
+                    أظهر أجزاء الجسر
+                </button>
+
+                <div id="bridgeText" style="
+                    text-align:center;
+                    color:#9baabd;
+                    font-size:13px;
+                    margin-top:12px;
+                ">
+                    شاهد كيف تتصل أجزاء الهيكل.
+                </div>
+
+            </div>
+
+            <p style="
+                color:#c5d2df;
+                font-size:14px;
+                line-height:1.9;
+                margin-top:16px;
+            ">
+                يساعد ترتيب الدعامات المثلثة على توزيع القوى في الهيكل، ويعتمد التصميم النهائي على حسابات هندسية دقيقة.
+            </p>
+
+        </section>
+
+
+        <!-- الشريحة 6: القطع المتوسطة -->
+        <section class="slide" style="
+            display:none;
+            height:100%;
+            overflow-y:auto;
+        ">
+
+            <div style="color:#00e5ff; font-size:13px; margin-bottom:10px;">
+                الدرس الثاني | القطع المتوسطة والارتفاعات
+            </div>
+
+            <h1 style="font-size:30px; margin:0 0 10px;">
+                4. تقسيم الألواح
+            </h1>
+
+            <p style="
+                color:#aab7c6;
+                font-size:15px;
+                line-height:1.8;
+            ">
+                عند العمل على لوح مثلثي، يحتاج المصمم إلى تحديد منتصف الأضلاع ورسم خطوط تساعده على تقسيم الشكل.
+            </p>
+
+            <div style="
+                background:#111d29;
+                border:1px solid #243849;
+                border-radius:17px;
+                padding:15px;
+                margin-top:15px;
+            ">
+
+                <div style="color:#00e5ff; font-size:13px;">
+                    حرّك قمة المثلث
+                </div>
+
+                <svg viewBox="0 0 320 240" style="width:100%;">
+
+                    <polygon id="medianTriangle"
+                        points="160,25 35,205 285,205"
+                        fill="rgba(0,229,255,0.08)"
+                        stroke="#00e5ff"
+                        stroke-width="3"/>
+
+                    <line id="medianLine"
+                        x1="160" y1="25" x2="160" y2="205"
+                        stroke="white"
+                        stroke-width="3"
+                        stroke-dasharray="7 5"/>
+
+                    <circle cx="160" cy="205" r="6" fill="#00e5ff"/>
+
+                    <text x="175" y="115"
+                        fill="white"
+                        font-size="14">
+                        القطعة المتوسطة
+                    </text>
+
+                    <text x="160" y="230"
+                        fill="#00e5ff"
+                        font-size="12"
+                        text-anchor="middle">
+                        منتصف الضلع
+                    </text>
+
+                </svg>
+
+                <label style="
+                    display:block;
+                    color:#c5d2df;
+                    font-size:14px;
+                    margin:10px 0;
+                ">
+                    غيّر موقع قمة اللوح:
+                </label>
+
+                <input type="range"
+                    min="90"
+                    max="230"
+                    value="160"
+                    oninput="moveMedian(this.value)"
+                    style="width:100%; accent-color:#00e5ff;">
+
+                <div style="
+                    color:#9baabd;
+                    font-size:13px;
+                    text-align:center;
+                    margin-top:8px;
+                ">
+                    لاحظ كيف يتغير اتجاه الخط مع تغيّر شكل اللوح.
+                </div>
+
+            </div>
+
+            <p style="
+                color:#c5d2df;
+                font-size:14px;
+                line-height:1.9;
+                margin-top:16px;
+            ">
+                يمكن الاستفادة من هذه الفكرة عند تخطيط تقسيم الألواح المثلثة في أعمال التصميم والديكور.
+            </p>
+
+        </section>
+
+
+        <!-- الشريحة 7: الحوامل -->
+        <section class="slide" style="
+            display:none;
+            height:100%;
+            overflow-y:auto;
+        ">
+
+            <div style="color:#00e5ff; font-size:13px; margin-bottom:10px;">
+                الدرس الثاني | القطع المتوسطة والارتفاعات
+            </div>
+
+            <h1 style="font-size:30px; margin:0 0 10px;">
+                5. الحوامل والدعامات
+            </h1>
+
+            <p style="
+                color:#aab7c6;
+                font-size:15px;
+                line-height:1.8;
+            ">
+                في بعض الحوامل، تساعد المسافة العمودية بين القمة والقاعدة على تحديد ارتفاع الهيكل.
+            </p>
+
+            <div style="
+                background:#111d29;
+                border:1px solid #243849;
+                border-radius:17px;
+                padding:15px;
+                margin-top:15px;
+            ">
+
+                <div style="color:#00e5ff; font-size:13px;">
+                    غيّر ارتفاع الحامل
+                </div>
+
+                <svg viewBox="0 0 320 250" style="width:100%;">
+
+                    <line x1="35" y1="210" x2="285" y2="210"
+                        stroke="#718397" stroke-width="4"/>
+
+                    <polygon id="standShape"
+                        points="160,55 65,210 255,210"
+                        fill="rgba(0,229,255,0.08)"
+                        stroke="#00e5ff"
+                        stroke-width="4"/>
+
+                    <line id="standHeight"
+                        x1="160" y1="55" x2="160" y2="210"
+                        stroke="white"
+                        stroke-width="3"
+                        stroke-dasharray="7 5"/>
+
+                    <path id="standRightAngle"
+                        d="M160 195 L175 195 L175 210"
+                        fill="none"
+                        stroke="#00e5ff"
+                        stroke-width="2"/>
+
+                    <text x="180" y="130"
+                        fill="white"
+                        font-size="14">
+                        الارتفاع
+                    </text>
+
+                </svg>
+
+                <label style="
+                    display:block;
+                    color:#c5d2df;
+                    font-size:14px;
+                    margin:10px 0;
+                ">
+                    ارفع أو اخفض القمة:
+                </label>
+
+                <input type="range"
+                    min="40"
+                    max="150"
+                    value="55"
+                    oninput="changeStand(this.value)"
+                    style="width:100%; accent-color:#00e5ff;">
+
+                <div id="standValue" style="
+                    color:#00e5ff;
+                    text-align:center;
+                    margin-top:8px;
+                ">
+                    ارتفاع كبير
+                </div>
+
+            </div>
+
+            <p style="
+                color:#c5d2df;
+                font-size:14px;
+                line-height:1.9;
+                margin-top:16px;
+            ">
+                نرى هذه الفكرة في الحوامل والهياكل التي تحتاج إلى تحديد ارتفاع واضح بالنسبة إلى قاعدتها.
+            </p>
+
+        </section>
+
+
+        <!-- الشريحة 8: الأثاث -->
+        <section class="slide" style="
+            display:none;
+            height:100%;
+            overflow-y:auto;
+        ">
+
+            <div style="color:#00e5ff; font-size:13px; margin-bottom:10px;">
+                الدرس الثاني | القطع المتوسطة والارتفاعات
+            </div>
+
+            <h1 style="font-size:30px; margin:0 0 10px;">
+                6. تصميم الأثاث
+            </h1>
+
+            <p style="
+                color:#aab7c6;
+                font-size:15px;
+                line-height:1.8;
+            ">
+                في تصميم سطح طاولة مثلثية، يمكن الاستفادة من الخطوط المتوسطة لتحديد مركز الشكل.
+            </p>
+
+            <div style="
+                background:#111d29;
+                border:1px solid #243849;
+                border-radius:17px;
+                padding:15px;
+                margin-top:15px;
+            ">
+
+                <div style="
+                    color:#00e5ff;
+                    font-size:13px;
+                    margin-bottom:10px;
+                ">
+                    اسحب زوايا المثلث واكتشف كيف يتغير مركزه
+                </div>
+
+                <button onclick="showFurnitureCenter()" style="
+                    width:100%;
+                    background:#00e5ff;
+                    color:#08121b;
+                    border:0;
+                    padding:13px;
+                    border-radius:10px;
+                    font-weight:bold;
+                    font-size:15px;
+                    cursor:pointer;
+                    margin-bottom:12px;
+                ">
+                    أظهر خطوط المنتصف
+                </button>
+
+                <svg id="furnitureSvg" viewBox="0 0 320 250" style="
+                    width:100%;
+                    touch-action:none;
+                    overflow:visible;
+                ">
+
+                    <polygon id="furnitureTriangle"
+                        points="160,25 35,215 285,215"
+                        fill="rgba(0,229,255,0.1)"
+                        stroke="#00e5ff"
+                        stroke-width="4"/>
+
+                    <!-- المتوسطات الثلاثة -->
+                    <g id="furnitureLines"
+                        stroke="white"
+                        stroke-width="2"
+                        stroke-dasharray="6 5"
+                        opacity="0">
+
+                        <line id="furnitureLine1"
+                            x1="160" y1="25" x2="160" y2="215"/>
+
+                        <line id="furnitureLine2"
+                            x1="35" y1="215" x2="222.5" y2="120"/>
+
+                        <line id="furnitureLine3"
+                            x1="285" y1="215" x2="97.5" y2="120"/>
+
+                    </g>
+
+                    <!-- أطوال الأضلاع الخارجية على الرسم -->
+                    <g fill="#ffffff"
+                        font-size="11"
+                        font-weight="bold"
+                        text-anchor="middle">
+
+                        <text id="sideAB">AB</text>
+                        <text id="sideBC">BC</text>
+                        <text id="sideCA">CA</text>
+
+                    </g>
+
+                    <!-- حروف رؤوس المثلث -->
+                    <g fill="#00e5ff"
+                        font-size="15"
+                        font-weight="bold">
+
+                        <text id="vertexA">A</text>
+                        <text id="vertexB">B</text>
+                        <text id="vertexC">C</text>
+
+                    </g>
+
+                    <!-- حروف منتصفات الأضلاع -->
+                    <g fill="#ffffff"
+                        font-size="12"
+                        font-weight="bold">
+
+                        <text id="midpointD">D</text>
+                        <text id="midpointE">E</text>
+                        <text id="midpointF">F</text>
+
+                    </g>
+
+                    <!-- مركز المثلث -->
+                    <circle id="furnitureCenter"
+                        cx="160" cy="151.7" r="8"
+                        fill="#00e5ff"
+                        stroke="white"
+                        stroke-width="2"
+                        opacity="0"/>
+
+                    <text id="furnitureLabel"
+                        x="177" y="145"
+                        fill="#00e5ff"
+                        font-size="14"
+                        font-weight="bold">
+                        G
+                    </text>
+
+                    <!-- نقاط سحب الزوايا -->
+                    <g id="furnitureHandles" fill="#00e5ff"
+                        stroke="white" stroke-width="2">
+
+                        <circle class="furnitureHandle"
+                            data-vertex="0"
+                            cx="160" cy="25" r="9"
+                            style="cursor:grab;"/>
+
+                        <circle class="furnitureHandle"
+                            data-vertex="1"
+                            cx="35" cy="215" r="9"
+                            style="cursor:grab;"/>
+
+                        <circle class="furnitureHandle"
+                            data-vertex="2"
+                            cx="285" cy="215" r="9"
+                            style="cursor:grab;"/>
+
+                    </g>
+
+                </svg>
+
+                <div style="
+                    color:#9baabd;
+                    font-size:13px;
+                    text-align:center;
+                    margin:5px 0 12px;
+                ">
+                    اسحب الدوائر الزرقاء لتغيير زوايا المثلث.
+                </div>
+
+                <!-- خانة أطوال أجزاء المتوسطات -->
+                <div style="
+                    background:#0b1723;
+                    border:1px solid #294052;
+                    border-radius:12px;
+                    padding:13px;
+                    margin-top:10px;
+                ">
+
+                    <div style="
+                        color:#00e5ff;
+                        font-size:14px;
+                        font-weight:bold;
+                        text-align:center;
+                        margin-bottom:12px;
+                    ">
+                        أطوال أجزاء المتوسطات
+                    </div>
+
+                    <div style="
+                        display:grid;
+                        grid-template-columns:1fr 1fr;
+                        gap:9px;
+                    ">
+
+                        <div style="
+                            background:#172635;
+                            border-radius:8px;
+                            padding:10px;
+                            text-align:center;
+                        ">
+                            <div style="color:#9baabd; font-size:12px;">
+                                من A إلى G
+                            </div>
+                            <strong id="lengthAG" style="color:#00e5ff;">
+                                AG: 0 cm
+                            </strong>
+                        </div>
+
+                        <div style="
+                            background:#172635;
+                            border-radius:8px;
+                            padding:10px;
+                            text-align:center;
+                        ">
+                            <div style="color:#9baabd; font-size:12px;">
+                                من G إلى D
+                            </div>
+                            <strong id="lengthGD" style="color:#00e5ff;">
+                                GD: 0 cm
+                            </strong>
+                        </div>
+
+                        <div style="
+                            background:#172635;
+                            border-radius:8px;
+                            padding:10px;
+                            text-align:center;
+                        ">
+                            <div style="color:#9baabd; font-size:12px;">
+                                من B إلى G
+                            </div>
+                            <strong id="lengthBG" style="color:#00e5ff;">
+                                BG: 0 cm
+                            </strong>
+                        </div>
+
+                        <div style="
+                            background:#172635;
+                            border-radius:8px;
+                            padding:10px;
+                            text-align:center;
+                        ">
+                            <div style="color:#9baabd; font-size:12px;">
+                                من G إلى E
+                            </div>
+                            <strong id="lengthGE" style="color:#00e5ff;">
+                                GE: 0 cm
+                            </strong>
+                        </div>
+
+                        <div style="
+                            background:#172635;
+                            border-radius:8px;
+                            padding:10px;
+                            text-align:center;
+                        ">
+                            <div style="color:#9baabd; font-size:12px;">
+                                من C إلى G
+                            </div>
+                            <strong id="lengthCG" style="color:#00e5ff;">
+                                CG: 0 cm
+                            </strong>
+                        </div>
+
+                        <div style="
+                            background:#172635;
+                            border-radius:8px;
+                            padding:10px;
+                            text-align:center;
+                        ">
+                            <div style="color:#9baabd; font-size:12px;">
+                                من G إلى F
+                            </div>
+                            <strong id="lengthGF" style="color:#00e5ff;">
+                                GF: 0 cm
+                            </strong>
+                        </div>
+
+                    </div>
+
+                    <div style="
+                        color:#718397;
+                        font-size:11px;
+                        text-align:center;
+                        margin-top:12px;
+                    ">
+                        تتغير الأطوال تلقائياً عند تحريك رؤوس المثلث.
+                    </div>
+
+                </div>
+
+                <div id="furnitureText" style="
+                    text-align:center;
+                    color:#9baabd;
+                    font-size:13px;
+                    line-height:1.8;
+                    margin-top:12px;
+                ">
+                    اسحب زوايا المثلث، ثم اضغط على الزر لاكتشاف نقطة التقاطع.
+                </div>
+
+            </div>
+
+            <p style="
+                color:#c5d2df;
+                font-size:14px;
+                line-height:1.9;
+                margin-top:16px;
+            ">
+                في لوح مثلثي متجانس، يقع مركز كتلته عند مركز المثلث؛ وهذه معلومة مفيدة عند دراسة اتزان بعض التصاميم.
+            </p>
+
+        </section>
+
+
+        <!-- الشريحة 9: الخاتمة -->
+        <section class="slide" style="
+            display:none;
+            height:100%;
+            overflow-y:auto;
+            text-align:center;
+            padding-top:20px;
+            box-sizing:border-box;
+        ">
+
+            <div style="color:#00e5ff; font-size:13px; margin-bottom:12px;">
+                النهاية
+            </div>
+
+            <h1 style="
+                font-size:35px;
+                margin:0 0 15px;
+            ">
+                المثلثات
+                <span style="color:#00e5ff;">في كل مكان</span>
+            </h1>
+
+            <p style="
+                color:#aab7c6;
+                font-size:15px;
+                line-height:1.9;
+            ">
+                من الأسقف والجسور إلى الأثاث والحوامل، نرى كيف تساعدنا الأفكار الهندسية في تصميم العالم من حولنا.
+            </p>
+
+            <div style="
+                display:grid;
+                grid-template-columns:1fr 1fr;
+                gap:10px;
+                margin-top:25px;
+                text-align:center;
+            ">
+
+                <div style="
+                    background:#111d29;
+                    border:1px solid #243849;
+                    padding:15px;
+                    border-radius:13px;
+                ">
+                    <div style="font-size:25px; color:#00e5ff;">1</div>
+                    <strong>الأسقف</strong>
+                </div>
+
+                <div style="
+                    background:#111d29;
+                    border:1px solid #243849;
+                    padding:15px;
+                    border-radius:13px;
+                ">
+                    <div style="font-size:25px; color:#00e5ff;">2</div>
+                    <strong>الإشارات</strong>
+                </div>
+
+                <div style="
+                    background:#111d29;
+                    border:1px solid #243849;
+                    padding:15px;
+                    border-radius:13px;
+                ">
+                    <div style="font-size:25px; color:#00e5ff;">3</div>
+                    <strong>الجسور</strong>
+                </div>
+
+                <div style="
+                    background:#111d29;
+                    border:1px solid #243849;
+                    padding:15px;
+                    border-radius:13px;
+                ">
+                    <div style="font-size:25px; color:#00e5ff;">4</div>
+                    <strong>الأثاث</strong>
+                </div>
+
+            </div>
+
+            <h2 style="
+                color:#00e5ff;
+                font-size:27px;
+                margin-top:35px;
+            ">
+                شكرًا لحسن استماعكم
+            </h2>
+
+        </section>
+
+    </main>
+
+
+    <!-- أزرار التنقل -->
+    <footer style="
+        position:fixed;
+        bottom:0;
+        right:0;
+        width:100%;
+        box-sizing:border-box;
+        padding:14px 18px;
+        background:#0d1722;
+        border-top:1px solid #243849;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        gap:10px;
+        z-index:10;
+    ">
+
+        <button onclick="previousSlide()" style="
+            background:#1b2938;
+            color:white;
+            border:1px solid #34495e;
+            padding:12px 18px;
+            border-radius:10px;
+            font-size:14px;
+            cursor:pointer;
+        ">
+            السابق
+        </button>
+
+        <div id="dots" style="
+            display:flex;
+            gap:6px;
+            align-items:center;
+        "></div>
+
+        <button onclick="nextSlide()" style="
+            background:#00e5ff;
+            color:#08121b;
+            border:0;
+            padding:12px 22px;
+            border-radius:10px;
+            font-size:14px;
+            font-weight:bold;
+            cursor:pointer;
+        ">
+            التالي
+        </button>
+
+    </footer>
+
+
+    <script>
+
+        // التنقل بين الشرائح
+
+        let currentSlide = 0;
+
+        const slides = document.querySelectorAll(".slide");
+
+        const progress = document.getElementById("progress");
+
+        const slideNumber = document.getElementById("slideNumber");
+
+        const dots = document.getElementById("dots");
+
+
+        function createDots() {
+
+            dots.innerHTML = "";
+
+            for (let i = 0; i < slides.length; i++) {
+
+                let dot = document.createElement("div");
+
+                dot.style.width = i === currentSlide ? "17px" : "7px";
+                dot.style.height = "7px";
+                dot.style.borderRadius = "10px";
+
+                dot.style.background =
+                    i === currentSlide ? "#00e5ff" : "#34495e";
+
+                dot.style.cursor = "pointer";
+                dot.style.transition = "0.3s";
+
+                dot.onclick = function() {
+
+                    currentSlide = i;
+
+                    showSlide();
+
+                };
+
+                dots.appendChild(dot);
+
+            }
+
+        }
+
+
+        function showSlide() {
+
+            slides.forEach(function(slide, index) {
+
+                slide.style.display =
+                    index === currentSlide ? "block" : "none";
+
+            });
+
+            progress.style.width =
+                ((currentSlide + 1) / slides.length * 100) + "%";
+
+            slideNumber.textContent =
+                String(currentSlide + 1).padStart(2, "0") +
+                " / " +
+                String(slides.length).padStart(2, "0");
+
+            createDots();
+
+        }
+
+
+        function nextSlide() {
+
+            if (currentSlide < slides.length - 1) {
+
+                currentSlide++;
+
+                showSlide();
+
+            }
+
+        }
+
+
+        function previousSlide() {
+
+            if (currentSlide > 0) {
+
+                currentSlide--;
+
+                showSlide();
+
+            }
+
+        }
+
+
+        // التفاعل الأول: تغيير ميل السقف
+
+        function changeRoof(value) {
+
+            let height = Number(value);
+
+            let topY = 185 - height;
+
+            document.getElementById("roofShape").setAttribute(
+                "points",
+                "45,185 160," + topY + " 275,185"
+            );
+
+            document.getElementById("roofSupport1").setAttribute(
+                "y1",
+                topY
+            );
+
+            let text = "ميل متوسط";
+
+            if (height < 65) {
+                text = "سقف منخفض";
+            }
+
+            if (height > 95) {
+                text = "سقف أكثر انحدارًا";
+            }
+
+            document.getElementById("roofValue").textContent = text;
+
+        }
+
+
+        // التفاعل الثاني: تدوير إشارة المرور
+
+        function rotateSign(value) {
+
+            document.getElementById("signGroup").setAttribute(
+                "transform",
+                "rotate(" + value + " 160 110)"
+            );
+
+            document.getElementById("signValue").textContent =
+                "زاوية التدوير: " + value + "°";
+
+        }
+
+
+        // التفاعل الثالث: بناء الجسر
+
+        let bridgeBuilt = false;
+
+        function buildBridge() {
+
+            bridgeBuilt = !bridgeBuilt;
+
+            document.getElementById("bridgeParts").style.opacity =
+                bridgeBuilt ? "1" : "0";
+
+            document.getElementById("bridgeParts").style.transition =
+                "opacity 0.5s";
+
+            document.querySelector(
+                ".slide:nth-of-type(5) button"
+            ).textContent =
+                bridgeBuilt ? "إخفاء الأجزاء" : "أظهر أجزاء الجسر";
+
+            document.getElementById("bridgeText").textContent =
+                bridgeBuilt
+                ? "لاحظ كيف تتصل الأجزاء لتكوين الهيكل."
+                : "شاهد كيف تتصل أجزاء الهيكل.";
+
+        }
+
+
+        // التفاعل الرابع: تحريك القطعة المتوسطة
+
+        function moveMedian(value) {
+
+            let x = Number(value);
+
+            document.getElementById("medianTriangle").setAttribute(
+                "points",
+                x + ",25 35,205 285,205"
+            );
+
+            document.getElementById("medianLine").setAttribute(
+                "x1",
+                x
+            );
+
+        }
+
+
+        // التفاعل الخامس: تغيير ارتفاع الحامل
+
+        function changeStand(value) {
+
+            let y = Number(value);
+
+            document.getElementById("standShape").setAttribute(
+                "points",
+                "160," + y + " 65,210 255,210"
+            );
+
+            document.getElementById("standHeight").setAttribute(
+                "y1",
+                y
+            );
+
+            document.getElementById("standRightAngle").setAttribute(
+                "d",
+                "M160 195 L175 195 L175 210"
+            );
+
+            let text = "ارتفاع متوسط";
+
+            if (y < 75) {
+                text = "ارتفاع كبير";
+            }
+
+            if (y > 115) {
+                text = "ارتفاع أقل";
+            }
+
+            document.getElementById("standValue").textContent = text;
+
+        }
+
+
+        // التفاعل السادس: إظهار مركز الطاولة
+
+        let furnitureVisible = false;
+
+        function showFurnitureCenter() {
+
+            furnitureVisible = !furnitureVisible;
+
+            document.getElementById("furnitureLines").style.opacity =
+                furnitureVisible ? "1" : "0";
+
+            document.getElementById("furnitureCenter").style.opacity =
+                furnitureVisible ? "1" : "0";
+
+            document.getElementById("furnitureLines").style.transition =
+                "opacity 0.5s";
+
+            document.getElementById("furnitureCenter").style.transition =
+                "opacity 0.5s";
+
+            document.querySelector(
+                ".slide:nth-of-type(8) button"
+            ).textContent =
+                furnitureVisible
+                ? "إخفاء خطوط المنتصف"
+                : "أظهر خطوط المنتصف";
+
+            document.getElementById("furnitureText").textContent =
+                furnitureVisible
+                ? "تتقاطع الخطوط المتوسطة عند مركز المثلث."
+                : "اسحب زوايا المثلث، ثم اضغط على الزر لاكتشاف نقطة التقاطع.";
+
+        }
+
+
+        // التفاعل السابع: تحريك زوايا المثلث وتحديث أطواله
+
+        const furnitureSvg = document.getElementById("furnitureSvg");
+
+        const furnitureTriangle = document.getElementById("furnitureTriangle");
+
+        const furnitureCenter = document.getElementById("furnitureCenter");
+
+        const furnitureLabel = document.getElementById("furnitureLabel");
+
+        const furnitureHandles = document.querySelectorAll(".furnitureHandle");
+
+        let furniturePoints = [
+            { x:160, y:25 },
+            { x:35, y:215 },
+            { x:285, y:215 }
+        ];
+
+        let activeFurnitureVertex = null;
+
+
+        // حساب المسافة بين نقطتين
+
+        function getDistance(P1, P2) {
+
+            return Math.sqrt(
+                Math.pow(P2.x - P1.x, 2) +
+                Math.pow(P2.y - P1.y, 2)
+            );
+
+        }
+
+
+        // تحويل المسافة من وحدات الرسم إلى سنتيمترات
+        // الحد الأقصى للطول هو 25 cm
+
+        const maxDistance = Math.sqrt(
+            300 * 300 + 230 * 230
+        );
+
+        function calculateLength(P1, P2) {
+
+            const distance = getDistance(P1, P2);
+
+            return (
+                distance / maxDistance * 25
+            ).toFixed(1);
+
+        }
+
+
+        // تحديث المثلث والخطوط ومركزه وأطواله
+
+        function updateFurnitureTriangle() {
+
+            const A = furniturePoints[0];
+            const B = furniturePoints[1];
+            const C = furniturePoints[2];
+
+
+            // تحديث شكل المثلث
+
+            furnitureTriangle.setAttribute(
+                "points",
+                A.x + "," + A.y + " " +
+                B.x + "," + B.y + " " +
+                C.x + "," + C.y
+            );
+
+
+            // حساب منتصف كل ضلع
+
+            const midpointBC = {
+                x:(B.x + C.x) / 2,
+                y:(B.y + C.y) / 2
+            };
+
+            const midpointAC = {
+                x:(A.x + C.x) / 2,
+                y:(A.y + C.y) / 2
+            };
+
+            const midpointAB = {
+                x:(A.x + B.x) / 2,
+                y:(A.y + B.y) / 2
+            };
+
+
+            // تحديث الخطوط المتوسطة
+
+            const line1 = document.getElementById("furnitureLine1");
+
+            line1.setAttribute("x1", A.x);
+            line1.setAttribute("y1", A.y);
+            line1.setAttribute("x2", midpointBC.x);
+            line1.setAttribute("y2", midpointBC.y);
+
+
+            const line2 = document.getElementById("furnitureLine2");
+
+            line2.setAttribute("x1", B.x);
+            line2.setAttribute("y1", B.y);
+            line2.setAttribute("x2", midpointAC.x);
+            line2.setAttribute("y2", midpointAC.y);
+
+
+            const line3 = document.getElementById("furnitureLine3");
+
+            line3.setAttribute("x1", C.x);
+            line3.setAttribute("y1", C.y);
+            line3.setAttribute("x2", midpointAB.x);
+            line3.setAttribute("y2", midpointAB.y);
+
+
+            // حساب مركز المثلث G
+
+            const centerX = (A.x + B.x + C.x) / 3;
+
+            const centerY = (A.y + B.y + C.y) / 3;
+
+            const G = {
+                x:centerX,
+                y:centerY
+            };
+
+
+            // تحريك نقطة المركز
+
+            furnitureCenter.setAttribute("cx", centerX);
+            furnitureCenter.setAttribute("cy", centerY);
+
+
+            // تحريك حرف المركز G
+
+            furnitureLabel.setAttribute("x", centerX + 14);
+            furnitureLabel.setAttribute("y", centerY - 7);
+
+
+            // تحديث حروف رؤوس المثلث
+
+            const vertexA = document.getElementById("vertexA");
+            const vertexB = document.getElementById("vertexB");
+            const vertexC = document.getElementById("vertexC");
+
+            vertexA.setAttribute("x", A.x + 12);
+            vertexA.setAttribute("y", A.y - 12);
+
+            vertexB.setAttribute("x", B.x - 20);
+            vertexB.setAttribute("y", B.y + 20);
+
+            vertexC.setAttribute("x", C.x + 10);
+            vertexC.setAttribute("y", C.y + 20);
+
+
+            // تحديث مواقع حروف منتصفات الأضلاع
+
+            const midpointD = document.getElementById("midpointD");
+            const midpointE = document.getElementById("midpointE");
+            const midpointF = document.getElementById("midpointF");
+
+            midpointD.setAttribute("x", midpointBC.x + 8);
+            midpointD.setAttribute("y", midpointBC.y);
+
+            midpointE.setAttribute("x", midpointAC.x - 17);
+            midpointE.setAttribute("y", midpointAC.y);
+
+            midpointF.setAttribute("x", midpointAB.x + 8);
+            midpointF.setAttribute("y", midpointAB.y);
+
+
+            // تحديد مكان كتابة طول كل ضلع على الرسم
+
+            function updateSideLabel(id, P1, P2) {
+
+                const label = document.getElementById(id);
+
+                const midX = (P1.x + P2.x) / 2;
+                const midY = (P1.y + P2.y) / 2;
+
+                const dx = midX - centerX;
+                const dy = midY - centerY;
+
+                const length = Math.hypot(dx, dy) || 1;
+
+                label.setAttribute(
+                    "x",
+                    midX + (dx / length) * 13
+                );
+
+                label.setAttribute(
+                    "y",
+                    midY + (dy / length) * 13
+                );
+
+                label.textContent =
+                    calculateLength(P1, P2) + " cm";
+
+            }
+
+
+            // تحديث أطوال الأضلاع الثلاثة
+
+            updateSideLabel("sideAB", A, B);
+
+            updateSideLabel("sideBC", B, C);
+
+            updateSideLabel("sideCA", C, A);
+
+
+            // تحديث أطوال أجزاء المتوسطات الستة
+
+            document.getElementById("lengthAG").textContent =
+                "AG: " + calculateLength(A, G) + " cm";
+
+            document.getElementById("lengthGD").textContent =
+                "GD: " + calculateLength(G, midpointBC) + " cm";
+
+
+            document.getElementById("lengthBG").textContent =
+                "BG: " + calculateLength(B, G) + " cm";
+
+            document.getElementById("lengthGE").textContent =
+                "GE: " + calculateLength(G, midpointAC) + " cm";
+
+
+            document.getElementById("lengthCG").textContent =
+                "CG: " + calculateLength(C, G) + " cm";
+
+            document.getElementById("lengthGF").textContent =
+                "GF: " + calculateLength(G, midpointAB) + " cm";
+
+
+            // تحريك دوائر الزوايا
+
+            furnitureHandles.forEach(function(handle) {
+
+                const index = Number(handle.dataset.vertex);
+
+                handle.setAttribute(
+                    "cx",
+                    furniturePoints[index].x
+                );
+
+                handle.setAttribute(
+                    "cy",
+                    furniturePoints[index].y
+                );
+
+            });
+
+        }
+
+
+        // تحويل مكان اللمس إلى إحداثيات داخل SVG
+
+        function getFurniturePosition(event) {
+
+            const point = furnitureSvg.createSVGPoint();
+
+            point.x = event.clientX;
+            point.y = event.clientY;
+
+            const screenMatrix = furnitureSvg.getScreenCTM();
+
+            if (!screenMatrix) {
+                return null;
+            }
+
+            return point.matrixTransform(screenMatrix.inverse());
+
+        }
+
+
+        // بدء سحب إحدى الزوايا
+
+        furnitureHandles.forEach(function(handle) {
+
+            handle.addEventListener("pointerdown", function(event) {
+
+                activeFurnitureVertex = Number(handle.dataset.vertex);
+
+                furnitureSvg.setPointerCapture(event.pointerId);
+
+                event.preventDefault();
+
+            });
+
+        });
+
+
+        // تحريك الزاوية أثناء السحب
+
+        furnitureSvg.addEventListener("pointermove", function(event) {
+
+            if (activeFurnitureVertex === null) {
+                return;
+            }
+
+            const position = getFurniturePosition(event);
+
+            if (!position) {
+                return;
+            }
+
+            // إبقاء الزوايا داخل مساحة الرسم
+
+            let x = Math.max(10, Math.min(310, position.x));
+
+            let y = Math.max(10, Math.min(240, position.y));
+
+
+            furniturePoints[activeFurnitureVertex] = {
+                x:x,
+                y:y
+            };
+
+
+            updateFurnitureTriangle();
+
+            event.preventDefault();
+
+        });
+
+
+        // إنهاء السحب
+
+        function stopFurnitureDragging() {
+
+            activeFurnitureVertex = null;
+
+        }
+
+
+        furnitureSvg.addEventListener(
+            "pointerup",
+            stopFurnitureDragging
+        );
+
+        furnitureSvg.addEventListener(
+            "pointercancel",
+            stopFurnitureDragging
+        );
+
+
+        // تحديث الرسم عند بداية العرض
+
+        updateFurnitureTriangle();
+
+
+        // أزرار لوحة المفاتيح
+
+        document.addEventListener("keydown", function(event) {
+
+            if (event.key === "ArrowLeft") {
+                nextSlide();
+            }
+
+            if (event.key === "ArrowRight") {
+                previousSlide();
+            }
+
+        });
+
+
+        // تشغيل العرض
+
+        showSlide();
+
+    </script>
+
+</body>
+</html>
